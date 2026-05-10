@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Endfield Overseas Gacha Helper",
+  "version": "1.0",
+  "description": "一鍵連動明日方舟：終末地海外服抽卡紀錄，並自動登入分析系統。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png",
+    "default_title": "Endfield Overseas Gacha Helper"
+  },
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.gryphline.com/*",
+    "https://endfield-gacha.web.app/*",
+    "https://*.endfield-gacha.web.app/*"
+  ]
+}
