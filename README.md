@@ -1,6 +1,6 @@
 # Endfield Overseas Gacha Helper Extension / 明日方舟：終末地海外服尋訪紀錄截取擴充功能
 
-A Chromium extension to assist in extracting authentication tokens (`account_token`) from the official Gryphline website and safely sending them to the [Endfield Gacha Analyze](https://github.com/kaihuang1122/Firebase-endfieldgacha) web application for generating statistical dashboards.
+A Chromium extension to assist in extracting authentication tokens (`account_token`) from the official Gryphline website and safely sending them to the [Endfield Gacha Analyze](https://github.com/arknights-gacha/Endfield-Overseas-Gacha-Analyze) web application for generating statistical dashboards.
 
 終末地海外服的登入輔助擴充功能，能夠協助您「一鍵」安全地由官方網站擷取登入 Token，並傳送至統計分析網頁。
 
